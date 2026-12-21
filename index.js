@@ -121,7 +121,7 @@ bot.on("message", async msg => {
     if (state.type === "addvps") {
       state.values[state.step] = value;
       state.step++;
-      const prompts = ["Masukkan IP/hostname VPS:", "Masukkan SSH port (default 22):", "Masukkan username SSH (contoh: ubuntu):", "Masukkan nama file private key yang sudah ada di folder keys/ (contoh: vps1_ed25519):"];
+      const prompts = ["", "Masukkan IP/hostname VPS:", "Masukkan SSH port (default 22):", "Masukkan username SSH (contoh: ubuntu):", "Masukkan nama file private key yang sudah ada di folder keys/ (contoh: vps1_ed25519):"];
       if (state.step < prompts.length) {
         sessions.set(msg.chat.id, state);
         return bot.sendMessage(msg.chat.id, prompts[state.step]);
