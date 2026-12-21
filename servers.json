@@ -1,0 +1,11 @@
+[
+  {
+    "id": "vps-utama",
+    "name": "VPS Utama",
+    "host": "203.0.113.10",
+    "port": 22,
+    "username": "root",
+    "keyFile": "keys/vps-utama_ed25519",
+    "description": "Ganti dengan detail VPS milik sendiri"
+  }
+]
